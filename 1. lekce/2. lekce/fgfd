@@ -1,0 +1,28 @@
+# Cyklus for
+for pozdrav in range(5)
+    print("ahoj")
+
+for pozdrav in range(5)
+    print(f"číslo:{pozdrav}")
+     
+# Pole
+
+ovoce = ["jablko", "hruška" , "třešen" ]
+print(ovoce[1])
+
+# Cyklus for & pole
+
+for kus  in ovoce
+    print(f"mám ráda:{kus}")
+
+# N-tice
+
+student = ("Anna", 17)
+print(sudenz[0])
+print(student[1])
+
+#N-tice & Pole
+
+studenti = [("jan", 15, ("jana", 16), ("anežka", 18)
+for jmeno, vek, mesto in studenti:
+    print(f"jmeno: {jmeno})
